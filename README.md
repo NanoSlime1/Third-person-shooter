@@ -6,25 +6,24 @@
 
 A third-person shooter made in Unreal Engine with C++ (about 5,000 lines of code).
 Team deathmatch against AI bots with rounds, respawns, weapons, pickups and a full menu system.
+My biggest learning project from 2022.
 
-<img width="100%" alt="Main menu" src="https://github.com/user-attachments/assets/5f4f612d-7268-4ac0-bcaf-34a36063e74c" />
+<p align="center">
+  <img width="720" alt="Rocket launcher" src="https://github.com/user-attachments/assets/5d71a480-962c-4cf7-895f-a9565bd40941" />
+</p>
 
 ## Screenshots
 <p>
-  <img width="49%" alt="Gameplay" src="https://github.com/user-attachments/assets/34c9ad36-7155-458e-ac93-d0d79e157f4b" />
-  <img width="49%" alt="Gameplay with rocket launcher" src="https://github.com/user-attachments/assets/a017a612-ee53-4c85-b824-be293f1cf142" />
-</p>
-<p>
-  <img width="49%" alt="Match finished" src="https://github.com/user-attachments/assets/b79508f6-334f-4fdb-80ca-e0d2151b71a2" />
-  <img width="49%" alt="Pause" src="https://github.com/user-attachments/assets/cbbd9a58-5761-4c89-8b30-0d526cb7dd6d" />
+  <img width="49%" alt="Explosion" src="https://github.com/user-attachments/assets/0866aa36-7310-4d3e-b6b4-3b7350b27930" />
+  <img width="49%" alt="Game over" src="https://github.com/user-attachments/assets/7884317d-51d6-4535-b9f9-868951124634" />
 </p>
 
 ## Gameplay
 - Team deathmatch against AI bots
 - Several rounds with a timer
-- Respawn after death with a countdown and free camera
+- Respawn after death with a countdown
 - Kills and deaths statistics at the end of the match
-- Main menu with level selection
+- Main menu with 3 levels: Sanctuary, DeathMatch, Labyrinth
 - Pause and mute
 
 ## Weapons and combat
@@ -62,6 +61,21 @@ Team deathmatch against AI bots with rounds, respawns, weapons, pickups and a fu
 1. Install Unreal Engine 4.26 and Visual Studio with C++ game development tools.
 2. Right-click `ShootThemUp.uproject` → Generate Visual Studio project files.
 3. Open the project and press Play. The game starts from the main menu.
+
+## Later version
+Later I reworked this project a bit: new levels, a new main menu and UI.
+Unfortunately, the files of that version were lost, so only these screenshots remain.
+
+<img width="100%" alt="Later version — main menu" src="https://github.com/user-attachments/assets/5f4f612d-7268-4ac0-bcaf-34a36063e74c" />
+
+<p>
+  <img width="49%" alt="Later version — gameplay" src="https://github.com/user-attachments/assets/34c9ad36-7155-458e-ac93-d0d79e157f4b" />
+  <img width="49%" alt="Later version — rocket launcher" src="https://github.com/user-attachments/assets/a017a612-ee53-4c85-b824-be293f1cf142" />
+</p>
+<p>
+  <img width="49%" alt="Later version — match finished" src="https://github.com/user-attachments/assets/b79508f6-334f-4fdb-80ca-e0d2151b71a2" />
+  <img width="49%" alt="Later version — pause" src="https://github.com/user-attachments/assets/cbbd9a58-5761-4c89-8b30-0d526cb7dd6d" />
+</p>
 
 ## What I learned
 - C++ gameplay programming in Unreal Engine
