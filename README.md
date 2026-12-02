@@ -6,7 +6,6 @@
 
 A third-person shooter made in Unreal Engine with C++ (about 5,000 lines of code).
 Team deathmatch against AI bots with rounds, respawns, weapons, pickups and a full menu system.
-My biggest learning project — later used as my bachelor's diploma project (2025).
 
 <img width="100%" alt="Main menu" src="https://github.com/user-attachments/assets/5f4f612d-7268-4ac0-bcaf-34a36063e74c" />
 
